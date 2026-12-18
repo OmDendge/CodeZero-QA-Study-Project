@@ -1,0 +1,70 @@
+# generated: 2026-12-18T08:19:28Z  git: git version 2.43.0
+## express
+43fca52d28a422c8be48fd489cbd4f2d6152bab6
+master
+2026-11-03 01:15:26 +0500
+  "version": "5.3.0",
+## router
+d4f4d863778a4db895b71c55aa8c26d45f61cf03
+master
+2026-11-17 09:18:30 +0100
+  "version": "2.3.0",
+## express: router dependency (package.json)
+30:    "router",
+57:    "router": "^2.2.0",
+## express: require('router') in lib
+lib/application.js:26:var Router = require('router');
+lib/express.js:19:var Router = require('router');
+## express: tracked files / top-level layout
+216
+    113 test
+     79 examples
+      6 lib
+      6 .github
+      1 package.json
+      1 index.js
+lib/application.js
+lib/express.js
+lib/request.js
+lib/response.js
+lib/utils.js
+lib/view.js
+## express: entry point
+module.exports = require('./lib/express');
+0
+## express: createApplication / app.use / proxy to router
+lib/application.js:152:app.handle = function handle(req, res, callback) {
+lib/application.js:177:  this.router.handle(req, res, done);
+lib/application.js:190:app.use = function use(fn) {
+lib/application.js:222:      return router.use(path, fn);
+lib/express.js:36:function createApplication() {
+lib/express.js:71:exports.Router = Router;
+## router: public API anchors
+index.js:37:module.exports = Router
+index.js:150:Router.prototype.handle = function handle (req, res, callback) {
+index.js:376:Router.prototype.use = function use (handler) {
+index.js:439:Router.prototype.route = function route (path) {
+index.js
+lib/layer.js
+lib/param.js
+lib/route.d.ts
+lib/route.js
+lib/symbols.js
+lib/tracing.js
+## git: last 3 commits (express)
+43fca52d|Lazizbek Ergashev|2026-11-03|deps: body-parser@^2.4.0 (#7563)
+6389ae5e|dependabot[bot]|2026-11-02|build(deps): bump the github-actions group with 7 updates (#7575)
+bcc0551c|dependabot[bot]|2026-11-02|build(deps-dev): bump hbs from 4.3.1 to 4.4.0 (#7580)
+## git: blame samples
+17cea2901 (Fabien Franzen 2014-08-02 190) app.use = function use(fn) {
+ce03cf49d (Tj Holowaychuk 2011-10-07 36) function createApplication() {
+## git: file history count (lib/application.js)
+201
+## git: compare v5.1.0..v5.2.0
+53
+ 38 files changed, 299 insertions(+), 1031 deletions(-)
+## git: tags / stashes
+306
+0
+## negative: frobnicate occurrences (expect 0)
+0

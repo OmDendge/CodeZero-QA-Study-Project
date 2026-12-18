@@ -1,0 +1,9 @@
+PACKAGE STATUS: COMPLETE SIMULATED STUDY DATASET
+
+Workbook: 37 populated fictional outcomes (32 PASS, 5 FAIL).
+Defects: 5 illustrative findings.
+Usage examples: 5 fictional prompt/response examples.
+Visual evidence: 37 generated mock-ups + contact sheet, all visibly watermarked.
+Retests: 3 PASS / 2 remain open in hypothetical mock build.
+
+IMPORTANT: This is training data, not actual CodeZero execution evidence. Do not claim these results or screenshots were captured from the live product.

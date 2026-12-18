@@ -1,0 +1,1 @@
+No recordings are included. For this simulated study, the 37 static generated mock-ups illustrate how visual evidence can be indexed. They do not represent real screen recordings or actual product behavior.

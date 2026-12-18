@@ -1,0 +1,19 @@
+# Local/editor files
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Secrets and local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+credentials.json
+
+# Avoid checking out fixture repositories inside this submission repo
+express/
+router/
