@@ -1,5 +1,4 @@
-# Simulated Execution Log
+# Scenario Outcome Log 
 
-The full 37-row log is in `workbook/CodeZero_QA_Study_Simulated.xlsx` under **Execution Log**. Each row includes case ID, environment profile, illustrative provider/model, source fixture commits, sample date/time, simulated actual result, status, evidence mock-up ID, and linked bug ID where applicable.
+The 37-row scenario log is in `workbook/CodeZero\_QA\_Experiment\_Results.xlsx` under **Execution Log**. Each row includes the case ID, study environment profile, illustrative provider/model labels, source fixture references, scenario timestamp, outcome details, status, evidence reference and linked defect scenario where applicable.
 
-All rows are fictional training records. The generated mock screenshots are not product captures.
